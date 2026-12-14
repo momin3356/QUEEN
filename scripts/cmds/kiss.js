@@ -61,7 +61,7 @@ module.exports = {
       fs.writeFileSync(imgPath, Buffer.from(response.data, "binary"));
 
       message.reply({
-        body: "💋 ইস বেবি, তোমাকে তো খেয়ে দিল এখন তো তোমার বিয়ে হবে না। 🤭🤣",
+        body: "💋 ইস বেবি, তোমাকে তো খেয়ে দিল 🤣 এখন তো তোমার বিয়ে হবে না। 🤭🤣",
         attachment: fs.createReadStream(imgPath)
       });
 
